@@ -12,7 +12,7 @@ export interface Product {
 }
 
 // Store
-export type Store = 'walmart' | 'gamestop'
+export type Store = 'walmart' | 'gamestop' | 'costco'
 
 // Task
 export interface Task {
